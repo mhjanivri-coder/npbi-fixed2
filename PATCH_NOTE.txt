@@ -1,0 +1,1 @@
+Fixed Financial Year and Calendar Year dropdown value handling. Summaries now read the stored year value instead of the display label, so FY 2025-26 correctly includes Jan 2026 calvings and FY 2026-27 includes Apr 2026 dry-offs/mortality.
